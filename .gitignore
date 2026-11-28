@@ -1,0 +1,52 @@
+# ========== CMake 构建产物 ==========
+# 编译输出文件夹，build 所有东西全部忽略
+build/
+build-*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# ========== STM32CubeMX 相关临时文件 ==========
+*.ioc.bak
+*.ioc.~*
+MXprojectBackup/
+Generated/
+# CubeMX 日志
+*.log
+
+# ========== 编译生成固件、调试文件 ==========
+*.elf
+*.hex
+*.bin
+*.map
+*.srec
+*.out
+
+# ========== VSCode 相关 ==========
+# .vscode/
+# 如果你想保留 launch.json / settings.json / c_cpp_properties.json，就注释掉上面一行，改用下面：
+# .vscode/**
+# !.vscode/launch.json
+# !.vscode/settings.json
+# !.vscode/c_cpp_properties.json
+# !.vscode/tasks.json
+.DS_Store
+*.swp
+*.swo
+
+# ========== CubeCLT / cube-cmake 临时文件 ==========
+.stm32cubemx/
+.cubeprogrammer/
+
+# ========== 其他杂项 ==========
+*.o
+*.obj
+*.d
+*.dep
+*.lst
+*.siz
+*.suo
+*.user
+*.user.*
